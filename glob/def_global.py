@@ -13,4 +13,8 @@ def reset_func():
     # print(f'{fault_active}')
     return False
 
+def invers_func(val_fault):
+    time.sleep(2)
+    return  not val_fault
+
 
